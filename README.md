@@ -175,6 +175,7 @@ The following resources list laboratories that accept Ukrainian scientists and s
 * [List of useful resources avilable in Czechia | Список корисних ресурсів в Чехії](https://www.stojimezaukrajinou.cz/ua). in Ukraininan | Українською. 
 * [Hub for Ukrainian scientists in Czechia | Центр для українських науковців в Чехії](https://www.studyin.cz/ukraine/570-dopomoga-ukrainskim-vcenim-help-for-ukrainian-scientists/)
 * [UA embassy in Prague | Посольство України в Празі](https://czechia.mfa.gov.ua/news/dopomoga-gromadyanam-ukrayini-shcho-postrazhdali-vid-vijni-u-chehiyi)
+* [Humanitarian benefit (humanitární dávka) calculator for Ukrainians in Czechia | Калькулятор гуманітарної допомоги в Чехії для українців](https://podatkyua.com/humanitarna-dopomoha-chekhiia/). Free, no registration. In Ukrainian | Українською.
 
   #### Brno | Брно
   
